@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Found Items</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="/">Home</a>
+  <a href="/lost">Lost Items</a>
+  <a href="/found">Found Items</a>
+</nav>
+
+<div class="container">
+  <h1> Found Items</h1>
+  <form method="GET" action="/found" class="search-box">
+  <input name="search" placeholder="Search found items">
+  <button type="submit">Search</button>
+</form>
+
+
+  <form method="POST" action="/add-found">
+    <input name="item" placeholder="Item Name" required>
+    <input name="place" placeholder="Place Found" required>
+    <input name="date" type="date" required>
+    <input name="contact" placeholder="Contact Number" required>
+    <button type="submit">Add Found Item</button>
+  </form>
+</div>
+
+</body>
+</html>
